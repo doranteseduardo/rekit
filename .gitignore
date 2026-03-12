@@ -1,0 +1,6 @@
+# Build output
+rekit
+src/*.o
+
+# macOS
+.DS_Store
